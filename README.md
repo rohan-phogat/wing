@@ -14,7 +14,7 @@ Answer Claude, open any app and find any file on your Mac, from your Android pho
 
 [![Download for Mac](https://img.shields.io/badge/Download%20for%20Mac-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/rohan-phogat/wing/releases/latest/download/Wingman.zip)&nbsp;&nbsp;[![Download for Android](https://img.shields.io/badge/Download%20for%20Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://getwingman.tech/download/android)
 
-[![Latest release](https://img.shields.io/github/v/release/rohan-phogat/wing?style=flat-square&label=latest&color=111111)](https://github.com/rohan-phogat/wing/releases/latest) [![Downloads](https://img.shields.io/github/downloads/rohan-phogat/wing/total?style=flat-square&label=downloads&color=111111)](https://github.com/rohan-phogat/wing/releases) ![macOS 13 or later, Apple silicon](https://img.shields.io/badge/macOS-13%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square&logo=apple&logoColor=white) ![Android 6 or later](https://img.shields.io/badge/Android-6%2B-3DDC84?style=flat-square&logo=android&logoColor=white) [![Free](https://img.shields.io/badge/price-free-111111?style=flat-square)](https://getwingman.tech)
+[![Latest release](https://img.shields.io/github/v/release/rohan-phogat/wing?style=flat-square&label=latest&color=111111)](https://github.com/rohan-phogat/wing/releases/latest) [![Downloads](https://img.shields.io/github/downloads/rohan-phogat/wing/total?style=flat-square&label=downloads&color=111111)](https://github.com/rohan-phogat/wing/releases) ![macOS 13.5 or later, Apple silicon](https://img.shields.io/badge/macOS-13.5%2B%20%C2%B7%20Apple%20silicon-111111?style=flat-square&logo=apple&logoColor=white) ![Android 6 or later](https://img.shields.io/badge/Android-6%2B-3DDC84?style=flat-square&logo=android&logoColor=white) [![Free](https://img.shields.io/badge/price-free-111111?style=flat-square)](https://getwingman.tech)
 
 [Website](https://getwingman.tech) &nbsp;·&nbsp; [Features](https://getwingman.tech/features) &nbsp;·&nbsp; [FAQ](https://getwingman.tech/faq) &nbsp;·&nbsp; [What's new](https://getwingman.tech/updates) &nbsp;·&nbsp; [Privacy](https://getwingman.tech/privacy)
 
@@ -59,7 +59,7 @@ See all of it, with pictures, on the [Features page](https://getwingman.tech/fea
 
 | | You need |
 |---|---|
-| **Mac** | Apple silicon (M1 or newer), macOS 13 or later |
+| **Mac** | Apple silicon (M1 or newer), macOS 13.5 or later |
 | **Phone** | Android 6 or later |
 | **Both** | An internet connection. VS Code and Claude Code only for the parts that use them: Finder, Chrome, your apps, Keep awake and Away work without either. |
 
